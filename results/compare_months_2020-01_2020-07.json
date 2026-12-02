@@ -1,0 +1,152 @@
+{
+ "2020-01": {
+  "global water (1e16 kg)": 1.2416322832709097,
+  "step-1 deficit vs analysis (%)": -0.28962833838386576,
+  "step-1 deficit vs ERA5 E-P (%)": -0.1745985680190353,
+  "ERA5 E-P per 6 h (%)": -0.11830264610821176,
+  "ERA5 hourly residual 10 UTC (%)": -0.31806443663562206,
+  "ERA5 hourly residual 22 UTC (%)": -0.0698694454404023,
+  "00Z step: GC change / ERA5 change (%)": [
+   -0.11274640019219334,
+   0.09910836181246907
+  ],
+  "06Z step: GC change / ERA5 change (%)": [
+   -0.5003728423583704,
+   -0.1079009064394582
+  ],
+  "12Z step: GC change / ERA5 change (%)": [
+   -0.11596638472465866,
+   0.10432154010824482
+  ],
+  "18Z step: GC change / ERA5 change (%)": [
+   -0.4425192292337662,
+   -0.11171759315437228
+  ],
+  "deficit level of largest humidity loss (hPa)": 850,
+  "deficit share at 850+925 hPa": 0.6057568134728563,
+  "offset A (ERA5,ERA5) (%)": -0.29824308405795097,
+  "offset C (ERA5,GC) (%)": -0.0928673790870202,
+  "grid-latent swap: gap removed": 1.2414324106276036,
+  "processor swap: gap removed": -0.20006253847266367,
+  "q-only swap in skip path: gap removed": 1.2286998101354327,
+  "T-only swap in skip path: gap removed": 0.10290848682115632,
+  "q level with largest drying share (hPa)": 850,
+  "drying share 850 / 925 / 700 hPa": [
+   0.47609013731253297,
+   0.2918456858762816,
+   0.1327127201537518
+  ],
+  "skip-path q slope 850 / 500 hPa": [
+   -0.9266943052290244,
+   -0.9325672563588142
+  ],
+  "kept, d: q 850 / 500 hPa": [
+   0.2926277281482472,
+   0.2895444866394859
+  ],
+  "kept, d_small: q 850 / 500 hPa": [
+   0.2639069214352436,
+   0.259978517904459
+  ],
+  "kept, d_large: q 850 / 500 hPa": [
+   0.7427010385215738,
+   0.7604011360819795
+  ],
+  "kept, weather_q: q 850 / 500 hPa": [
+   0.6695358366145906,
+   0.7136907879803538
+  ],
+  "kept, uniform_rel: q 850 / 500 hPa": [
+   0.7283828719472761,
+   0.7093703805538769
+  ],
+  "kept, uniform_abs: q 850 / 500 hPa": [
+   0.8074895578410701,
+   0.8606768701095445
+  ],
+  "global water kept, d": 0.2717416481662616,
+  "global water kept, d_large": 0.7348850053121718,
+  "global water kept, uniform_rel": 0.7486876422545984,
+  "global water kept, uniform_abs": 0.7911503099680814,
+  "kept, weather_all: T / z / u 500 hPa": [
+   0.874001653941954,
+   0.9331146153243175,
+   0.857520060827341
+  ]
+ },
+ "2020-07": {
+  "global water (1e16 kg)": 1.3765854847418746,
+  "step-1 deficit vs analysis (%)": -0.22302667178045807,
+  "step-1 deficit vs ERA5 E-P (%)": -0.24292987871314628,
+  "ERA5 E-P per 6 h (%)": 0.028480088015200664,
+  "ERA5 hourly residual 10 UTC (%)": -0.7379004188604265,
+  "ERA5 hourly residual 22 UTC (%)": -0.41900204019342985,
+  "00Z step: GC change / ERA5 change (%)": [
+   0.07956026956313685,
+   0.36464074065308744
+  ],
+  "06Z step: GC change / ERA5 change (%)": [
+   -0.5521557273622623,
+   -0.36199007528845834
+  ],
+  "12Z step: GC change / ERA5 change (%)": [
+   0.019794083801571417,
+   0.3195937559568747
+  ],
+  "18Z step: GC change / ERA5 change (%)": [
+   -0.40499778879422843,
+   -0.28427040608800513
+  ],
+  "deficit level of largest humidity loss (hPa)": 850,
+  "deficit share at 850+925 hPa": 0.4913507128539109,
+  "offset A (ERA5,ERA5) (%)": -0.21392964705045114,
+  "offset C (ERA5,GC) (%)": -0.02903867155144215,
+  "grid-latent swap: gap removed": 0.9552391436877951,
+  "processor swap: gap removed": 0.09667062912043943,
+  "q-only swap in skip path: gap removed": 0.9848398218840848,
+  "T-only swap in skip path: gap removed": 0.07665148065805749,
+  "q level with largest drying share (hPa)": 850,
+  "drying share 850 / 925 / 700 hPa": [
+   0.321088192670599,
+   0.14482620122481565,
+   0.12459501210867117
+  ],
+  "skip-path q slope 850 / 500 hPa": [
+   -0.9273609846933791,
+   -0.9388914238027881
+  ],
+  "kept, d: q 850 / 500 hPa": [
+   0.2680062562796989,
+   0.2742587931166551
+  ],
+  "kept, d_small: q 850 / 500 hPa": [
+   0.23410348780779866,
+   0.2411820529227287
+  ],
+  "kept, d_large: q 850 / 500 hPa": [
+   0.7278556381637186,
+   0.7616982223714991
+  ],
+  "kept, weather_q: q 850 / 500 hPa": [
+   0.6157123734184288,
+   0.6549071559934057
+  ],
+  "kept, uniform_rel: q 850 / 500 hPa": [
+   0.7060184995285729,
+   0.7277089982096738
+  ],
+  "kept, uniform_abs: q 850 / 500 hPa": [
+   0.7736278290029188,
+   0.8794332553454323
+  ],
+  "global water kept, d": 0.27807576617042695,
+  "global water kept, d_large": 0.7498437433326219,
+  "global water kept, uniform_rel": 0.7400767777806497,
+  "global water kept, uniform_abs": 0.7861678306498409,
+  "kept, weather_all: T / z / u 500 hPa": [
+   0.8483384789871325,
+   0.9180878104348584,
+   0.8358883108022936
+  ]
+ }
+}

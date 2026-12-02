@@ -1,0 +1,19 @@
+# Large or regenerable; kept local only
+data/
+activations/
+sae/
+envs/
+repos/
+logs/
+pod_bundle.tar.gz
+*.npz
+*.npy
+*.pt
+*.nc
+*.zarr/
+*.tar.gz
+
+# Python
+__pycache__/
+*.pyc
+.venv*/

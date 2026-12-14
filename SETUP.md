@@ -1735,14 +1735,12 @@ the pre-patch results (kept in `results/pre_grid_patch/`; `compare_results.py`, 
 - `phase1.sh` (on the pod): for `operational` then `full37` (env `MODELS`, `MONTH` override), it
   fetches the month and runs the six water tests. Logs go to `logs/p1_*`. Resumable.
 
-**SSH key:** `~/.ssh/runpod_ed25519` (no passphrase, so runs can be unattended; it's only for
-the rented machine). Public half, for RunPod Settings → SSH Public Keys:
-`ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMUT9eLJsFjedV1DW3R2mp2tdc/DAQVBQ203sSdY5QLG graphcast-interp-runpod`
+**SSH key:** a dedicated key pair for the rented machine only, added under RunPod Settings → SSH Public Keys.
 
 **On the day:**
 1. Charlie starts the pod (A100/H100 80 GB, on-demand, RunPod PyTorch template, 50 GB container
    + 300 GB volume) and sends the `ssh root@IP -p PORT` line.
-2. `scp -P PORT -i ~/.ssh/runpod_ed25519 pod_bundle.tar.gz root@IP:~` and unpack into `~/graphcast-interp`.
+2. `scp -P PORT -i ~/.ssh/<pod_key> pod_bundle.tar.gz root@IP:~` and unpack into `~/graphcast-interp`.
 3. Run `bash scripts/pod/pod_setup.sh`, then `nohup bash scripts/pod/phase1.sh &`.
 4. Copy `results/*_operational*`, `results/*_full37*` and `logs/p1_*` back, then terminate the pod.
 

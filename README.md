@@ -43,9 +43,9 @@ anonymously. `scripts/make_era5_sample.py` and `scripts/fetch_era5_month.py` bui
 
 Charlie Murray, independent researcher.
 
-The experiments were designed, coded and run with substantial help from Claude (Anthropic), used as
-a research assistant through Claude Code. Charlie chose the questions, reviewed the results, and is
-responsible for the claims.
+The experiments were designed, coded and run with assistance from Claude (Anthropic), used as a
+research assistant through Claude Code. Everything was reviewed by a person and all questions
+written by a person.
 
 ## Licence and third-party material
 

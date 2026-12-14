@@ -1,7 +1,7 @@
 # GraphCast interpretability: findings so far
 
 Living summary, updated after every step. Last update: 2026-10-28.
-For a plain-language explanation see `OVERVIEW.md`. The full lab log (commands, every table, caveats) is `~/graphcast-interp/SETUP.md` in WSL.
+For a plain-language explanation see `OVERVIEW.md`. The full lab log (commands, every table, caveats) is `SETUP.md`.
 Figures are in `figures/` next to this file.
 
 ## The two questions

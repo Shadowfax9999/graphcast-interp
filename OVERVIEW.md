@@ -1,7 +1,7 @@
 # Looking inside an AI weather model: what we're doing and what we've found
 
 *Plain-language overview, updated as the project moves. Last update: 2026-10-28.*
-*For the numbered results see `FINDINGS.md`; for every command and table see `~/graphcast-interp/SETUP.md` (in WSL).*
+*For the numbered results see `FINDINGS.md`; for every command and table see `SETUP.md`.*
 
 ---
 
@@ -268,9 +268,8 @@ world's water in its first step, in winter and summer alike.
 
 - `FINDINGS.md`: numbered results with status (established / refuted / open) and key numbers.
 - `figures/`: all plots.
-- `~/graphcast-interp/` in WSL Ubuntu: code (`scripts/`), data, results, and `SETUP.md`, the
-  full lab log with commands.
-- Nothing is in git yet.
+- `scripts/`: code. `results/`: small results. `SETUP.md`: the full lab log with commands.
+- Data, activations and SAE weights are kept locally, not in git.
 
 ## Glossary
 
